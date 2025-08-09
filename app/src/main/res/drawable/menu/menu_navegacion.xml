@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/xProducto"
+        android:icon="@drawable/ic_user"
+        android:title="@string/producto" />
+
+    <item
+        android:id="@+id/xSplash"
+        android:title="@string/zona" />
+
+    <item
+        android:id="@+id/xConfirmar"
+        android:title="@string/contactos" />
+
+    <item
+        android:id="@+id/xRegistro"
+        android:title="@string/nuevo_producto" />
+
+    <item
+        android:id="@+id/xIniciar"
+        android:title="@string/novedades" />
+
+
+
+</menu>

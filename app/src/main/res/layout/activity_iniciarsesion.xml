@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/constraintLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fondaa"
+    tools:context=".iniciarsesionActivity">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+        <TextView
+            android:id="@+id/textView5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="180dp"
+            android:fontFamily="@font/a"
+            android:textColor="@color/a1"
+            android:textStyle="bold"
+            android:textAlignment="center"
+            android:textSize="34sp"
+            android:text="@string/titulob" />
+        <TextView
+            android:id="@+id/textView6"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/a2"
+            android:fontFamily="@font/a"
+            android:textStyle="bold"
+            android:textAlignment="center"
+            android:text="@string/titulobb" />
+        <EditText
+            android:id="@+id/editTextText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="50dp"
+            android:layout_marginEnd="50dp"
+            android:textColor="@color/black"
+            android:ems="10"
+            android:hint="@string/titulobbb"
+            android:inputType="text"
+            android:minHeight="48dp" />
+        <TextView
+            android:id="@+id/textView7"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/a2"
+            android:fontFamily="@font/a"
+            android:textStyle="bold"
+            android:textAlignment="center"
+            android:text="@string/titulobbbb"
+            />
+
+        <EditText
+            android:id="@+id/editTextTextPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="50dp"
+            android:layout_marginEnd="50dp"
+            android:autofillHints=""
+            android:textColor="@color/black"
+            android:ems="10"
+            android:hint="@string/titulobbbbb"
+            android:inputType="textPassword"
+            android:minHeight="48dp" />
+
+        <TextView
+            android:id="@+id/tvolvido"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/olvido"
+            android:layout_marginTop="4dp"
+            android:layout_marginStart="150dp"
+ />
+
+        <Button
+            android:id="@+id/ingresar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="70dp"
+            android:layout_marginStart="70dp"
+            android:backgroundTint="@color/a4"
+            android:text="@string/titulobbbbbb" />
+        <TextView
+            android:id="@+id/textView8"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textAlignment="center"
+            android:text="@string/tb" />
+        <Button
+            android:id="@+id/registro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="90dp"
+            android:layout_marginStart="90dp"
+            android:backgroundTint="@color/a4"
+            android:drawableEnd="@drawable/registro"
+            android:text="@string/tbb" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

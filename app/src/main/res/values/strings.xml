@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">ProyectoMovil</string>
+    <string name="tituloa1">Condimentos</string>
+    <string name="tituloaa">YebveK</string>
+    <string name="tituloaaa">Calidad y variedad </string>
+    <string name="tituloaaaa">A tu alcance</string>
+    <string name="titulob">Iniciar Sesion</string>
+    <string name="titulobb">Ingresar Numero </string>
+    <string name="titulobbb">Ej.71004000</string>
+    <string name="titulobbbb">Ingresar Contrasena</string>
+    <string name="titulobbbbb">Constraseña</string>
+    <string name="titulobbbbbb">INGRESAR</string>
+    <string name="tb">Si no tienes una cuenta .REGISTRATE aqui abajo</string>
+    <string name="tbb">REGISTRO</string>
+    <string name="tituloc">NUEVO REGISTRO</string>
+    <string name="titulocc">Numero para Inciar Sesion:</string>
+    <string name="tituloccc">Numero</string>
+    <string name="titulc">Nueva Contrasena:</string>
+    <string name="titulcc">Contrasena</string>
+    <string name="titulccc">Confirmar Contrasena:</string>
+    <string name="titulcccc">Contrasena Nuevamente</string>
+    <string name="bc">REGISTRAR</string>
+    <string name="titulod">"¿ -Confirmar Registro-  ? "</string>
+    <string name="llamada" />
+    <string name="icono" />
+    <string name="d1">Confirmar</string>
+    <string name="d3">Cancelar</string>
+    <string name="a1">NOMBRE COMPLETO</string>
+    <string name="a2">Ingrese Nombre</string>
+    <string name="a3">APELLIDO COMPLETO</string>
+    <string name="a4">Ingrese Apellido</string>
+    <string name="a5">Zona (Ubicacion)</string>
+    <string name="a6">DESCRIPCION DE LA ZONA</string>
+    <string name="a7">Descripcion</string>
+    <string name="lista_pulpa">Lista_Productos</string>
+
+    <string name="tprecio">tprecio</string>
+    <string name="c_digo">codigo</string>
+    <string name="cantidad_oo">cantidad_oo</string>
+    <string name="icono_desc">IconoDetalles</string>
+    <string name="nombre">nombre</string>
+
+    <string name="contenido">contenido</string>
+    <string name="producto">PRODUCTO</string>
+    <string name="zona">ZONAS PARA MAÑANA</string>
+    <string name="contactos">"CONTACTO "</string>
+    <string name="nuevo_producto">NUEVOS LANZAMIENTOS</string>
+    <string name="novedades">NOVEDADES</string>
+    <string name="open">open</string>
+    <string name="close">close</string>
+
+    <string name="app_namex">TuNombreDeAplicacion</string>
+    <string name="openx">Abrir menú</string>
+    <string name="closex">Cerrar menú</string>
+    <string name="olvido">Presiona si olvidaste tu Contraseña</string>
+    <string name="veri">Verificacion de Numero</string>
+    <string name="as">Ingrese Su Numero</string>
+    <string name="veri1">Verificar</string>
+    <string name="reseteo">Reseteo de Contrasena</string>
+    <string name="reseteo2">Contrasena nueva</string>
+    <string name="reseteo3">Confirmar Contrasena Nueva</string>
+    <string name="reseteo4">Confirmar</string>
+</resources>

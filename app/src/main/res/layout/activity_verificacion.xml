@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/ConstraintLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fondaa"
+    tools:context=".VerificacionActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/textView23"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="200dp"
+            android:textSize="22sp"
+            android:textColor="@color/a2"
+            android:text="@string/veri"
+            android:textStyle="bold"
+            android:textAlignment="center"
+            android:fontFamily="@font/a"
+            />
+
+        <ImageView
+            android:id="@+id/imageView2"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+
+            app:srcCompat="@drawable/verificacion" />
+
+        <EditText
+            android:id="@+id/tvtelefono"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/edithtext"
+            android:drawableStart="@drawable/icotres"
+            android:drawablePadding="10dp"
+            android:hint="@string/as"
+            android:inputType="textEmailAddress"
+            android:layout_marginEnd="30dp"
+            android:layout_marginStart="30dp"
+            android:padding="20dp" />
+
+        <Button
+            android:id="@+id/VerificacionBoton"
+            android:layout_marginTop="4dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="110dp"
+            android:layout_marginStart="110dp"
+            android:backgroundTint="@color/a4"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:text="@string/veri1" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
